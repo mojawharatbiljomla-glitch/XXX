@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwiftCart Music - Admin Dashboard</title>
+    <meta name="description" content="Admin dashboard for SwiftCart Music to manage payments, products, and orders." />
+    <meta property="og:title" content="SwiftCart Music - Admin Dashboard" />
+    <meta property="og:description" content="Admin dashboard for SwiftCart Music to manage payments, products, and orders." />
+    <meta property="og:image:alt" content="A preview of the SwiftCart Music admin dashboard." />
+    <meta name="twitter:title" content="SwiftCart Music - Admin Dashboard" />
+    <meta name="twitter:description" content="Admin dashboard for SwiftCart Music to manage payments, products, and orders." />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="app" class="dashboard-container">
+      <aside class="sidebar">
+        <div class="sidebar__header">
+          <a href="/" class="sidebar__logo-link" aria-label="Go to Homepage">
+            <div class="sidebar__logo">
+              <i data-lucide="shopping-cart"></i>
+              <h1>SwiftCart Music</h1>
+            </div>
+          </a>
+          <button class="sidebar__toggle" aria-label="Toggle sidebar">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+        <nav class="sidebar__nav">
+          <ul>
+            <li><a href="#" data-page="overview"><i data-lucide="layout-dashboard"></i><span>Overview</span></a></li>
+            <li><a href="#" data-page="products"><i data-lucide="package"></i><span>Products</span></a></li>
+            <li><a href="#" data-page="orders"><i data-lucide="list-ordered"></i><span>All Orders</span></a></li>
+            <li class="sidebar__nav-item--active">
+              <a href="#" data-page="payment-review">
+                <i data-lucide="credit-card"></i>
+                <span>Payment Review</span>
+                <span class="badge">1</span>
+              </a>
+            </li>
+            <li><a href="#" data-page="discounts"><i data-lucide="tag"></i><span>Discounts</span></a></li>
+            <li><a href="#" data-page="pages"><i data-lucide="file-text"></i><span>Pages</span></a></li>
+            <li><a href="#" data-page="admins"><i data-lucide="users"></i><span>Admins</span></a></li>
+            <li><a href="#" data-page="settings"><i data-lucide="settings"></i><span>Settings</span></a></li>
+          </ul>
+        </nav>
+        <div class="sidebar__footer">
+          <a href="#" data-page="logout"><i data-lucide="log-out"></i><span>Logout</span></a>
+        </div>
+      </aside>
+      <main class="main-content">
+        <!-- Content is now rendered by main.js -->
+      </main>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
